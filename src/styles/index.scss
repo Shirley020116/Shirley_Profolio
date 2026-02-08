@@ -1,0 +1,27 @@
+@use './theme' as *;
+@use './variables' as *;
+
+body {
+  background: var(--bg-page);
+  color: var(--text-primary);
+}
+
+h1 {
+  font-size: var(--font-h1);
+  margin: 0;
+}
+
+h2 {
+  font-size: var(--font-h2);
+  margin: 0;
+}
+
+h3 {
+  font-size: var(--font-h3);
+  margin: 0;
+}
+
+p {
+  font-size: var(--font-body);
+  line-height: 1.6;
+}
