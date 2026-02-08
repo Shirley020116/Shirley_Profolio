@@ -2,8 +2,13 @@
 @use './variables' as *;
 
 body {
+  font-family: "Poppins", sans-serif;
   background: var(--bg-page);
   color: var(--text-primary);
+
+  :lang(zh-TW) {
+    font-family: "Noto Sans TC", sans-serif;
+  }
 }
 
 h1 {
