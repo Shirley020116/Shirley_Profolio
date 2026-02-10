@@ -1,6 +1,6 @@
 import { useState, useRef, useEffect } from 'react'
 import styles from './Header.module.scss'
-import avatar from '../../assets/avator.jpg'
+import avatar from '@/assets/avator.jpg'
 
 export default function Header() {
   const [isMenuOpen, setIsMenuOpen] = useState(false)
