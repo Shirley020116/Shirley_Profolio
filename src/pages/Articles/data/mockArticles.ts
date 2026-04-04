@@ -1,0 +1,108 @@
+import type { Article } from '../types';
+
+export const mockArticles: Article[] = [
+  {
+    id: '1',
+    slug: 'react-compiler-deep-dive',
+    title: 'React Compiler 實戰筆記：告別手動 useMemo',
+    excerpt:
+      'React 19 內建的 Compiler 幫你自動處理 memoization，這篇記錄我實際導入後遇到的坑與效能比較。',
+    coverImage: 'https://images.unsplash.com/photo-1633356122544-f134324a6cee?w=800&q=80',
+    category: 'Frontend',
+    tags: ['React', 'Performance', 'Compiler'],
+    publishedAt: '2025-03-15',
+    readingTime: 8,
+    featured: true,
+  },
+  {
+    id: '2',
+    slug: 'tailwind-v4-migration',
+    title: 'Tailwind CSS v4 遷移指南：CSS-first 設定全面解析',
+    excerpt:
+      '從 v3 升上 v4 的設定方式完全不同，這篇整理所有 breaking changes 與遷移腳本的使用技巧。',
+    coverImage: 'https://images.unsplash.com/photo-1555066931-4365d14bab8c?w=800&q=80',
+    category: 'Frontend',
+    tags: ['Tailwind CSS', 'CSS', 'Migration'],
+    publishedAt: '2025-02-20',
+    readingTime: 6,
+    featured: false,
+  },
+  {
+    id: '3',
+    slug: 'framer-motion-animation-patterns',
+    title: 'Framer Motion 動畫設計模式：從進場到手勢交互',
+    excerpt:
+      'layout animations、AnimatePresence 到 drag gesture，整理最常用的動畫 pattern 與設計原則。',
+    coverImage: 'https://images.unsplash.com/photo-1558655146-9f40138edfeb?w=800&q=80',
+    category: 'UI/UX',
+    tags: ['Animation', 'Framer Motion', 'UX'],
+    publishedAt: '2025-01-10',
+    readingTime: 10,
+    featured: true,
+  },
+  {
+    id: '4',
+    slug: 'figma-variables-design-token',
+    title: 'Figma Variables 與 Design Token 工作流',
+    excerpt:
+      '用 Figma Variables 建立 token 系統，搭配 Style Dictionary 自動同步到前端 CSS Variables。',
+    coverImage: 'https://images.unsplash.com/photo-1561070791-2526d30994b5?w=800&q=80',
+    category: 'UI/UX',
+    tags: ['Figma', 'Design System', 'Tokens'],
+    publishedAt: '2024-12-05',
+    readingTime: 7,
+    featured: false,
+  },
+  {
+    id: '5',
+    slug: 'typescript-utility-types',
+    title: 'TypeScript Utility Types 完整筆記',
+    excerpt:
+      'Partial, Pick, Omit, Infer... 整理所有內建 utility types 的使用場景與實際案例。',
+    coverImage: 'https://images.unsplash.com/photo-1516116216624-53e697fedbea?w=800&q=80',
+    category: 'Frontend',
+    tags: ['TypeScript', 'Types'],
+    publishedAt: '2024-11-18',
+    readingTime: 12,
+    featured: false,
+  },
+  {
+    id: '6',
+    slug: 'notion-as-cms',
+    title: '用 Notion 當 CMS：Portfolio 串接實踐',
+    excerpt:
+      '這篇部落格就是這樣串的！詳細記錄 Notion API + Vercel Edge Function 的完整架構與踩坑過程。',
+    coverImage: 'https://images.unsplash.com/photo-1611224923853-80b023f02d71?w=800&q=80',
+    category: 'Tools',
+    tags: ['Notion', 'CMS', 'API', 'Vercel'],
+    publishedAt: '2024-10-30',
+    readingTime: 9,
+    featured: false,
+  },
+  {
+    id: '7',
+    slug: 'frontend-engineer-career-growth',
+    title: '前端工程師成長路線：從 Junior 到 Senior 的轉變',
+    excerpt:
+      '工作兩年的自我反思，技術深度 vs 廣度怎麼取捨？溝通能力為何比你想的更重要。',
+    coverImage: 'https://images.unsplash.com/photo-1522202176988-66273c2fd55f?w=800&q=80',
+    category: 'Career',
+    tags: ['Career', 'Growth', 'Reflection'],
+    publishedAt: '2024-09-14',
+    readingTime: 5,
+    featured: false,
+  },
+  {
+    id: '8',
+    slug: 'css-container-queries',
+    title: 'CSS Container Queries 終於可以用了',
+    excerpt:
+      '媒體查詢的終結者？Container Queries 讓元件真正做到自適應，不再依賴視窗寬度。',
+    coverImage: 'https://images.unsplash.com/photo-1507721999472-8ed4421c4af2?w=800&q=80',
+    category: 'Frontend',
+    tags: ['CSS', 'Responsive', 'Container Queries'],
+    publishedAt: '2024-08-22',
+    readingTime: 6,
+    featured: false,
+  },
+];
